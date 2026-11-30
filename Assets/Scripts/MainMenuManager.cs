@@ -1,4 +1,5 @@
 
+using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -8,6 +9,9 @@ public class MainMenuManager : MonoBehaviour
     public GameObject mainMenuPanel;
     public GameObject howToPlayPanel;
     public GameObject playerProfilePanel;
+
+    [Header("Player Statistics")]
+    public TMP_Text playerStatsText;
 
     void Start()
     {
@@ -21,6 +25,8 @@ public class MainMenuManager : MonoBehaviour
 
         mainMenuPanel.SetActive(hasProfile);
         playerProfilePanel.SetActive(!hasProfile);
+
+        RefreshPlayerStats();
     }
 
     public void ShowMainMenu()
@@ -28,6 +34,8 @@ public class MainMenuManager : MonoBehaviour
         playerProfilePanel.SetActive(false);
         howToPlayPanel.SetActive(false);
         mainMenuPanel.SetActive(true);
+
+        RefreshPlayerStats();
     }
 
     public void PlayGame()
@@ -45,6 +53,8 @@ public class MainMenuManager : MonoBehaviour
     {
         howToPlayPanel.SetActive(false);
         mainMenuPanel.SetActive(true);
+
+        RefreshPlayerStats();
     }
 
     public void ExitGame()
@@ -53,31 +63,55 @@ public class MainMenuManager : MonoBehaviour
         Application.Quit();
     }
 
+    // ==========================================
+    // PLAYER STATISTICS
+    // ==========================================
 
-public void ResetPlayerProfile()
-{
-    if (PlayerProfileManager.Instance == null)
+    public void RefreshPlayerStats()
     {
-        Debug.LogError("Player Profile Manager not found.");
-        return;
+        if (PlayerProfileManager.Instance == null ||
+            playerStatsText == null)
+        {
+            return;
+        }
+
+        PlayerProfileManager profile =
+            PlayerProfileManager.Instance;
+
+        playerStatsText.text =
+            "Player: " + profile.PlayerName +
+            "\nBest Score: " + profile.BestScore +
+            "\nHighest Room: " + profile.HighestRoom + "/5";
     }
 
-    PlayerProfileManager.Instance.ResetProfile();
+    // ==========================================
+    // RESET PLAYER PROFILE
+    // ==========================================
 
-    mainMenuPanel.SetActive(false);
-    howToPlayPanel.SetActive(false);
-    playerProfilePanel.SetActive(true);
-
-    PlayerProfileUI profileUI =
-        playerProfilePanel.GetComponent<PlayerProfileUI>();
-
-    if (profileUI != null)
+    public void ResetPlayerProfile()
     {
-        profileUI.ClearProfileForm();
+        if (PlayerProfileManager.Instance == null)
+        {
+            Debug.LogError("Player Profile Manager not found.");
+            return;
+        }
+
+        PlayerProfileManager.Instance.ResetProfile();
+
+        mainMenuPanel.SetActive(false);
+        howToPlayPanel.SetActive(false);
+        playerProfilePanel.SetActive(true);
+
+        PlayerProfileUI profileUI =
+            playerProfilePanel.GetComponent<PlayerProfileUI>();
+
+        if (profileUI != null)
+        {
+            profileUI.ClearProfileForm();
+        }
+
+        RefreshPlayerStats();
+
+        Debug.Log("Player profile has been reset.");
     }
-
-    Debug.Log("Player profile has been reset.");
-}
-
-
 }
