@@ -212,8 +212,9 @@ public class GameManager : MonoBehaviour
             // -------------------------
 
             if (currentRoom == 5)
-            {
-                score += 500;
+{
+    score += 500;
+    SavePlayerProgress();
 
                 ShowFeedback(
                     "FINAL CODE ACCEPTED",
@@ -246,8 +247,9 @@ public class GameManager : MonoBehaviour
             }
 
             score += pointsEarned;
+SavePlayerProgress();
 
-            ShowFeedback(
+ShowFeedback(
                 "CORRECT",
                 "+" + pointsEarned +
                 " POINTS   |   CODE DIGIT " +
@@ -328,7 +330,9 @@ public class GameManager : MonoBehaviour
 
         currentRoom++;
 
-        LoadRoom(currentRoom);
+SavePlayerProgress();
+
+LoadRoom(currentRoom);
 
         blackoutPanel.SetActive(false);
     }
@@ -1319,8 +1323,9 @@ public class GameManager : MonoBehaviour
     // =========================================================
 
     void GameOver()
-    {
-        gameEnded = true;
+{
+    gameEnded = true;
+    SavePlayerProgress();
 
         canAnswer = false;
 
@@ -1339,8 +1344,9 @@ public class GameManager : MonoBehaviour
     // =========================================================
 
     void GameClear()
-    {
-        gameEnded = true;
+{
+    gameEnded = true;
+    SavePlayerProgress();
 
         canAnswer = false;
 
@@ -1425,6 +1431,33 @@ public class GameManager : MonoBehaviour
 
         SceneManager.LoadScene(
             "MainMenuScene"
+        );
+    }
+
+    // =========================================================
+    // WEEK 13 - SAVE PLAYER PROGRESS
+    // =========================================================
+
+    void SavePlayerProgress()
+    {
+        if (PlayerProfileManager.Instance == null)
+        {
+            Debug.LogWarning(
+                "Player profile manager not found. Progress not saved."
+            );
+            return;
+        }
+
+        PlayerProfileManager.Instance.SaveProgress(
+            score,
+            currentRoom
+        );
+
+        Debug.Log(
+            "Progress saved. Best Score: " +
+            PlayerProfileManager.Instance.BestScore +
+            " | Highest Room: " +
+            PlayerProfileManager.Instance.HighestRoom
         );
     }
 
