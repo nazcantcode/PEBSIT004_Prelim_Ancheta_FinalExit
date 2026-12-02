@@ -1,5 +1,5 @@
 using UnityEngine;
-
+using TMPro;
 public class PlayerMovement : MonoBehaviour
 {
     [Header("Movement")]
@@ -33,9 +33,39 @@ public class PlayerMovement : MonoBehaviour
     private int selectedDoor = 0;
 
     void Start()
-    {
-        playerRect = GetComponent<RectTransform>();
-    }
+{
+    playerRect = GetComponent<RectTransform>();
+
+    ConfigureArrow("UpButton", "\u25B2", 0f);
+    ConfigureArrow("DownButton", "\u25B2", 180f);
+    ConfigureArrow("LeftButton", "\u25B2", 90f);
+    ConfigureArrow("RightButton", "\u25B2", -90f);
+}
+
+void ConfigureArrow(string buttonName, string symbol, float rotation)
+{
+    Transform button = transform.parent.Find(buttonName);
+
+    if (button == null)
+        return;
+
+    TMP_Text arrowText =
+        button.GetComponentInChildren<TMP_Text>(true);
+
+    if (arrowText == null)
+        return;
+
+    arrowText.richText = false;
+    arrowText.text = symbol;
+    arrowText.enableAutoSizing = false;
+    arrowText.fontSize = 48f;
+    arrowText.fontStyle = FontStyles.Bold;
+    arrowText.color = Color.white;
+    arrowText.alignment = TextAlignmentOptions.Center;
+
+    arrowText.rectTransform.localRotation =
+        Quaternion.Euler(0f, 0f, rotation);
+}
 
     void Update()
     {
