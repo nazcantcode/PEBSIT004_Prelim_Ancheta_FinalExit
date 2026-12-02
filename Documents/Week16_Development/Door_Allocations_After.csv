@@ -1,0 +1,2 @@
+Environment,Operation,Iterations,Allocation_count,Allocations_per_call,Positive_control_count,Scope
+Unity Editor Edit Mode,PlayerMovement.IsTouching,10000,0,0,1,Unity GC.Alloc recorder; warmed delegate; not whole-game FPS

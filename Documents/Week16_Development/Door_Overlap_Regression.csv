@@ -1,0 +1,6 @@
+Test,Expected,Actual,Result
+Overlapping rectangles,True,True,PASS
+Separated rectangles,False,False,PASS
+Touching edges match Rect.Overlaps policy,False,False,PASS
+One-unit overlap,True,True,PASS
+Vertical separation,False,False,PASS

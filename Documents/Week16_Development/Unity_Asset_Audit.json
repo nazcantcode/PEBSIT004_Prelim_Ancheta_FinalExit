@@ -1,0 +1,50 @@
+{
+    "unityVersion": "6000.6.0f1",
+    "activeBuildTarget": "Android",
+    "graphicsDevice": "Intel(R) Iris(R) Xe Graphics / Direct3D11",
+    "version": "1.0",
+    "applicationId": "com.AnchetaPogi.FinalExit",
+    "androidVersionCode": 1,
+    "minSdk": 26,
+    "targetSdk": 0,
+    "architecture": 2,
+    "scenes": [
+        "Assets/Scenes/MainMenuScene.unity",
+        "Assets/Scenes/LoadingScene.unity",
+        "Assets/Scenes/GameScene.unity"
+    ],
+    "textures": [
+        {
+            "path": "Assets/Welcome/2d-template.png",
+            "format": "ETC2_RGBA8",
+            "graphicsFormat": "RGBA_ETC2_SRGB",
+            "filter": "Bilinear",
+            "wrap": "Clamp",
+            "compression": "Compressed",
+            "width": 1400,
+            "height": 400,
+            "defaultMaxSize": 2048,
+            "androidMaxSize": 2048,
+            "runtimeMemoryBytes": 1120928,
+            "androidOverride": false,
+            "mipmaps": false,
+            "readable": false
+        },
+        {
+            "path": "Assets/Sprites/bg room.png",
+            "format": "RGB24",
+            "graphicsFormat": "R8G8B8_SRGB",
+            "filter": "Bilinear",
+            "wrap": "Clamp",
+            "compression": "Compressed",
+            "width": 1024,
+            "height": 571,
+            "defaultMaxSize": 1024,
+            "androidMaxSize": 2048,
+            "runtimeMemoryBytes": 4093856,
+            "androidOverride": false,
+            "mipmaps": false,
+            "readable": false
+        }
+    ]
+}

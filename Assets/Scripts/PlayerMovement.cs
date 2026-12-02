@@ -21,6 +21,11 @@ public class PlayerMovement : MonoBehaviour
 
     private RectTransform playerRect;
 
+    // Reuse the corner buffers for the sequential door checks each frame.
+    // AI-assisted Week 16 optimization; verified by the Editor allocation check.
+    private readonly Vector3[] firstCorners = new Vector3[4];
+    private readonly Vector3[] secondCorners = new Vector3[4];
+
     private bool canMove = true;
 
     // Mobile movement
@@ -199,9 +204,6 @@ void ConfigureArrow(string buttonName, string symbol, float rotation)
         RectTransform first,
         RectTransform second)
     {
-        Vector3[] firstCorners = new Vector3[4];
-        Vector3[] secondCorners = new Vector3[4];
-
         first.GetWorldCorners(firstCorners);
         second.GetWorldCorners(secondCorners);
 
