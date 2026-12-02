@@ -2,6 +2,7 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class MainMenuManager : MonoBehaviour
 {
@@ -12,6 +13,7 @@ public class MainMenuManager : MonoBehaviour
 
     [Header("Player Statistics")]
     public TMP_Text playerStatsText;
+    public GameObject CreditsPanel { get; private set; }
 
     void Start()
     {
@@ -27,7 +29,45 @@ public class MainMenuManager : MonoBehaviour
         playerProfilePanel.SetActive(!hasProfile);
 
         RefreshPlayerStats();
+        CreateCredits();
     }
+
+    // Week 17 release requirement: accessible credits using the existing UI style.
+    void CreateCredits()
+    {
+        var template = mainMenuPanel.transform.Find("HowToPlayButton").GetComponent<Button>();
+        var credits = Instantiate(template, mainMenuPanel.transform);
+        credits.name = "CreditsButton";
+        credits.GetComponent<RectTransform>().anchoredPosition = new Vector2(700, -350);
+        credits.GetComponentInChildren<TMP_Text>().text = "Credits";
+        credits.onClick = new Button.ButtonClickedEvent();
+        credits.onClick.AddListener(OpenCredits);
+
+        CreditsPanel = new GameObject("CreditsPanel", typeof(RectTransform), typeof(Image));
+        var rect = CreditsPanel.GetComponent<RectTransform>();
+        rect.SetParent(mainMenuPanel.transform.parent, false);
+        rect.anchorMin = Vector2.zero; rect.anchorMax = Vector2.one;
+        rect.offsetMin = Vector2.zero; rect.offsetMax = Vector2.zero;
+        CreditsPanel.GetComponent<Image>().color = new Color(0.025f, 0.035f, 0.06f, 0.98f);
+        var label = new GameObject("CreditsText", typeof(RectTransform), typeof(TextMeshProUGUI)).GetComponent<TextMeshProUGUI>();
+        label.rectTransform.SetParent(rect, false);
+        label.rectTransform.anchorMin = new Vector2(0.1f, 0.25f);
+        label.rectTransform.anchorMax = new Vector2(0.9f, 0.9f);
+        label.rectTransform.offsetMin = label.rectTransform.offsetMax = Vector2.zero;
+        label.font = playerStatsText.font; label.fontSize = 36;
+        label.alignment = TextAlignmentOptions.Center;
+        label.text = "FINAL EXIT - CREDITS\n\nDevelopment: Naz Aaron B. Ancheta\nMedieval pixel art asset FREE - Blackspire\nFree 2D Mega Pack - Brackeys\n2D Dungeon Art Background - Zhivko Minchev\nUnity template resources and TextMesh Pro\nLiberation Sans - Red Hat (SIL OFL 1.1)\n\nAI assistance: code review, optimization and verification\nVersion " + Application.version;
+        var back = Instantiate(template, rect);
+        back.name = "CreditsBackButton";
+        back.GetComponent<RectTransform>().anchoredPosition = new Vector2(0, -350);
+        back.GetComponentInChildren<TMP_Text>().text = "Back";
+        back.onClick = new Button.ButtonClickedEvent();
+        back.onClick.AddListener(CloseCredits);
+        CreditsPanel.SetActive(false);
+    }
+
+    public void OpenCredits() { mainMenuPanel.SetActive(false); CreditsPanel.SetActive(true); }
+    public void CloseCredits() { CreditsPanel.SetActive(false); ShowMainMenu(); }
 
     public void ShowMainMenu()
     {

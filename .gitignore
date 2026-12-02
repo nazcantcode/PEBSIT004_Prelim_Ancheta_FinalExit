@@ -79,3 +79,6 @@ crashlytics-build.properties
 # Local submission evidence and raw performance recordings are packaged separately.
 /ProfilerCaptures/
 /Submission_Output/
+# Preserve local recovery scenes without including them in release source.
+/Assets/_Recovery/
+/Assets/_Recovery.meta

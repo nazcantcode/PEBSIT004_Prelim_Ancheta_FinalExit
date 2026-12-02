@@ -142,7 +142,7 @@ public class FinalExitPlayProbe
     void OnLog(string message,string stack,LogType type) {if(type==LogType.Error||type==LogType.Exception||type==LogType.Assert)errors.Add(message+"\n"+stack);}
     void Check(string name,bool result,string actual)
     {
-        tests.Add("W16-"+(++testId).ToString("00")+",\""+name+"\","+(result?"PASS":"FAIL")+",\""+actual.Replace("\"","'")+"\",Unity Editor automated Play Mode");
+        tests.Add("W"+FinalExitVerification.Arg("-finalExitWeek","16")+"-"+(++testId).ToString("00")+",\""+name+"\","+(result?"PASS":"FAIL")+",\""+actual.Replace("\"","'")+"\",Unity Editor automated Play Mode");
         File.WriteAllLines(Path.Combine(output,"PlayMode_Progress.csv"),tests);
         if(!result)throw new Exception("Verification failed: "+name+"; "+actual);
     }
@@ -185,6 +185,12 @@ public class FinalExitPlayProbe
         Capture("Editor_Main_Menu"); yield return new EditorWaitForSeconds(0.12f);
         Click("HowToPlayButton"); Check("How to Play opens",menu.howToPlayPanel.activeSelf,"Instructions panel active");
         Capture("Editor_How_To_Play"); yield return new EditorWaitForSeconds(0.12f); Click("BackButton");
+        if(FinalExitVerification.Arg("-finalExitWeek","16")!="16")
+        {
+            Click("CreditsButton");Check("Credits open",menu.CreditsPanel.activeSelf,"Credits visible");
+            Capture("Editor_Credits");yield return new EditorWaitForSeconds(0.12f);
+            Click("CreditsBackButton");Check("Credits return",menu.mainMenuPanel.activeSelf&&!menu.CreditsPanel.activeSelf,"Returned to Main Menu");
+        }
         var loadRows=new List<string>{"Attempt,Elapsed_seconds,Procedure,Environment"};
         for(int i=1;i<=3;i++)
         {
@@ -230,6 +236,8 @@ public class FinalExitPlayProbe
         Capture("Editor_Game_Over");yield return new EditorWaitForSeconds(0.12f);Click("RetryButton");yield return new EditorWaitForSeconds(0.35f);
         gm=Find<GameManager>();Check("Retry resets run",Field<int>(gm,"lives")==3&&Field<int>(gm,"score")==0,"Room 1; 3 lives; score zero");
         // Fresh 65-second gameplay profile: move in a repeating square, no answers.
+        if(FinalExitVerification.Arg("-finalExitWeek","16")=="16")
+        {
         yield return new EditorWaitForSeconds(2f);
         var samples=new FrameSample[20000];int frames=0;int lastFrame=-1;
         using(var cpu=ProfilerRecorder.StartNew(ProfilerCategory.Internal,"Main Thread",1))
@@ -257,6 +265,7 @@ public class FinalExitPlayProbe
         }
         Check("Sustained profiling",frames>0&&samples[frames-1].elapsed>=60,"At least 60 seconds of real-time Editor gameplay captured; nominal duration 65 seconds");
         Capture("Editor_After_Profile");yield return new EditorWaitForSeconds(0.12f);
+        }
         gm.GoToMainMenu();yield return new EditorWaitForSeconds(0.35f);menu=Find<MainMenuManager>();menu.ResetPlayerProfile();
         profile=Find<PlayerProfileManager>();Check("Profile reset",string.IsNullOrEmpty(profile.PlayerName)&&profile.BestScore==0&&profile.HighestRoom==0,"Only the game's three profile keys reset; original test-machine profile restored afterward");
     }
