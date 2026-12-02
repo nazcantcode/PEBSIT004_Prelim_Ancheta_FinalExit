@@ -1,0 +1,7 @@
+Metric,Before_mean,After_mean,After_minus_before,Percent_change,Limit
+Main_thread_nanoseconds,16642312.227074236,16721536.487880351,79224.26080611534,0.4760411878178251,One sequential run per version; Editor/profiling overhead; no statistical significance claim
+Total_used_memory_bytes,2153156759.077318,2079921699.984528,-73235059.09279013,-3.4012878432582485,One sequential run per version; Editor/profiling overhead; no statistical significance claim
+Texture_memory_bytes,241543467.28769585,227348561.1072718,-14194906.180424064,-5.876750193172022,One sequential run per version; Editor/profiling overhead; no statistical significance claim
+GC_allocated_bytes,57896.76676085281,62583.93579164518,4687.169030792364,8.095735380445488,One sequential run per version; Editor/profiling overhead; no statistical significance claim
+SetPass_calls,8.981762137169278,8.981433728726147,-0.0003284084431314227,-0.0036563921212338516,One sequential run per version; Editor/profiling overhead; no statistical significance claim
+Draw_calls,9.392756229129207,9.39401753481176,0.0012613056825525604,0.013428493743305576,One sequential run per version; Editor/profiling overhead; no statistical significance claim

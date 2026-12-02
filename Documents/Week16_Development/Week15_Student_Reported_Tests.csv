@@ -1,0 +1,33 @@
+Case,Activity,Student_reported_result,Provenance,Original_screenshot
+TC01,Main Menu loading,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC02,How to Play instructions,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC03,Start Game,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC04,Four-directional movement,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC05,Room boundaries,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC06,Pause functionality,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC07,Resume functionality,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC08,HUD readability,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC09,CHOOSE without approaching a door,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC10,Correct answer above 15 seconds: 200 points,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC11,Correct answer at 15 seconds or below: 100 points,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC12,Incorrect answer and life deduction,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC13,Timer expiration,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC14,Game Over after all lives lost,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC15,Retry,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC16,Completion of all five rooms,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC17,Return to Main Menu,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC18,Saved player progress,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC19,CHOOSE without approaching a door,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC20,Rapid repeated CHOOSE input,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC21,Movement boundary restrictions,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC22,Pause/Resume timer behavior,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC23,Minimize/reopen without crashing,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC24,Offline gameplay,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC25,Empty player-name validation,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC26,Saved profile persistence after reopening,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC27,Editor standard landscape,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC28,Editor mobile landscape,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC29,Physical Android compatibility,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC30,HUD regression,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC31,Movement regression,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated
+TC32,Gameplay regression,PASS,Student confirmation in conversation; week15 684d0c0a5517e6f4ebdbe83b1e52869d865030a4,Unavailable locally; no substitute generated

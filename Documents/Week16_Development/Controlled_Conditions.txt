@@ -1,0 +1,3 @@
+Unity Editor Play Mode; Android target; Direct3D11; resolution 2400x1080; quality Ultra; target 60; vSync 0; Deep Profile disabled; duration 64.9955709 seconds; 3895 Update samples.
+Scenario: fresh room 1; 2-second warm-up; right/up/left/down input changes every 4 seconds for 65 seconds; no answer submission; natural timeouts. Instrumented Editor data, not Android runtime. New controlled comparison: same runner, same machine, same isolated project, explicit Ultra quality, 2400x1080, same scenario on Week 15 and optimized source. Original capture remains preliminary only. -1 means unavailable counter.
+Raw binary log preserves the session; .data contains the Profiler's retained frame window.

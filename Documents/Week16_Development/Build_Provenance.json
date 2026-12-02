@@ -1,0 +1,12 @@
+{
+  "source_commit": "f6c5155ac1d7333f477b323b08bfd615a7883bc6",
+  "working_tree_note": "Build included pre-existing modified dynamic TMP fallback font asset; not a clean commit checkout.",
+  "apk_sha256": "965ef3907435c2e4754a908e99db334a932fe1941c6f08dda6edc0ab78b71505",
+  "apk_bytes": 34048196,
+  "signature": "apksigner verify exit 0; v2 true; one signer",
+  "files": {
+    "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset": "f53586850a70c4f308e7e71b99b63881a49f38de4bd40f4edb7fe7ae6ecf8a52",
+    "ProjectSettings/ProjectSettings.asset": "b9ba49bc7dd6d3d9f0a07b910c0c47fd1dbef77b0125351693d67de860eb1d86",
+    "Assets/Scripts/PlayerMovement.cs": "a3c3e0a5c673129d91c7f482eef951b44d742bd7718e001d1eb7b8c3acdfbaa5"
+  }
+}

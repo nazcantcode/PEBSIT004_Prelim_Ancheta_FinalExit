@@ -1,0 +1,60 @@
+{
+  "before": {
+    "samples": 3895,
+    "valid_counter_samples": 3893,
+    "duration_seconds": 64.99557089999996,
+    "Main_thread_nanoseconds": {
+      "mean": 16642312.227074236,
+      "max": 46486900.0
+    },
+    "Total_used_memory_bytes": {
+      "mean": 2153156759.077318,
+      "max": 2525309828.0
+    },
+    "Texture_memory_bytes": {
+      "mean": 241543467.28769585,
+      "max": 241603307.0
+    },
+    "GC_allocated_bytes": {
+      "mean": 57896.76676085281,
+      "max": 388696.0
+    },
+    "SetPass_calls": {
+      "mean": 8.981762137169278,
+      "max": 12.0
+    },
+    "Draw_calls": {
+      "mean": 9.392756229129207,
+      "max": 12.0
+    }
+  },
+  "after": {
+    "samples": 3880,
+    "valid_counter_samples": 3878,
+    "duration_seconds": 65.0038144,
+    "Main_thread_nanoseconds": {
+      "mean": 16721536.487880351,
+      "max": 66370700.0
+    },
+    "Total_used_memory_bytes": {
+      "mean": 2079921699.984528,
+      "max": 2453540364.0
+    },
+    "Texture_memory_bytes": {
+      "mean": 227348561.1072718,
+      "max": 227408721.0
+    },
+    "GC_allocated_bytes": {
+      "mean": 62583.93579164518,
+      "max": 431247.0
+    },
+    "SetPass_calls": {
+      "mean": 8.981433728726147,
+      "max": 12.0
+    },
+    "Draw_calls": {
+      "mean": 9.39401753481176,
+      "max": 12.0
+    }
+  }
+}
