@@ -29,3 +29,6 @@ Local PlayerPrefs are not encrypted or tamper-resistant; no cloud recovery. No a
 AI assisted code review, optimization, testing/build automation and documentation. Reflections use student-provided words with grammar/formatting assistance only. Timed mock demonstration, original reflection/signature and independent live defense/E3 remain student/instructor activities.
 
 RC build succeeded: zero errors, five warnings; APK SHA256 01d1bad9cfed9cb8d352c659375653ee680cb1b042c40c16f310d843aaf5d6e6; signature v2 verified. Student timed rehearsal and physical full-loop acceptance remain pending until confirmed.
+
+## Week18 final artifact
+Exact Week17 APK reused, SHA256 01d1bad9cfed9cb8d352c659375653ee680cb1b042c40c16f310d843aaf5d6e6. No new gameplay changes. Final tag week18. Student rehearsal, full device-loop acceptance, signature and live defense/E3 remain pending. See weekly package readiness records.
