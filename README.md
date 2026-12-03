@@ -32,3 +32,9 @@ RC build succeeded: zero errors, five warnings; APK SHA256 01d1bad9cfed9cb8d352c
 
 ## Week18 final artifact
 Exact Week17 APK reused, SHA256 01d1bad9cfed9cb8d352c659375653ee680cb1b042c40c16f310d843aaf5d6e6. No new gameplay changes. Final tag week18. Student rehearsal, full device-loop acceptance, signature and live defense/E3 remain pending. See weekly package readiness records.
+
+## Acceptance evidence update
+Android student-performed checks now pass: four-direction movement, pause, five-room completion (1300 points), saved progress after reopening, Game Over and retry (Room1,3 lives,score0). Actual device screenshots and student confirmations recorded. Both reflections confirmed accurate by the student.
+
+Originality declaration signature/date deferred by the student. No separate timed rehearsal duration was recorded; prior verified demonstrations are reused, without claiming the timed requirement complete. Classroom presentation, individual defense and E3 remain future student/instructor activities. Gameplay background source/license remains unverified. Historical Week14 participant records and Week15 original screenshots remain unavailable.
+Original release tags and APK unchanged; see updated package manifests and verification records.
