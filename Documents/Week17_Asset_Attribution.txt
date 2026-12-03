@@ -1,0 +1,19 @@
+FINAL EXIT - Week 17 asset verification
+
+Verified imported package: 2D Dungeon Pixel Art Tileset, Zhivko Minchev.
+Official listing: https://assetstore.unity.com/packages/2d/environments/2d-dungeon-pixel-art-tileset-171343
+Listing identifies version 1.0 and Standard Unity Asset Store EULA.
+Local metadata: Assets/2D Dungeon PixelArt Tileset/Dungeon-2D-PixelArt-Tileset.png.meta
+AssetOrigin productId 171343; packageName 2D Dungeon Pixel Art Tileset;
+packageVersion 1.0; uploadId 374422. This establishes the imported package identity.
+
+This small tilesheet is distinct from Assets/Sprites/bg room.png. The background's
+metadata has no AssetOrigin record. No verified source/license for that background
+has been established. Earlier attribution of the background to this publisher is
+not substantiated by the matching tileset metadata. Credits now separate the
+verified tileset from the unverified gameplay background. Original records preserved.
+
+Other records: Blackspire Medieval pixel art asset FREE; Brackeys Free 2D Mega Pack;
+Unity template resources/TextMesh Pro. Liberation Sans SIL OFL 1.1 notice is included
+in Assets/StreamingAssets/LiberationSans-License.txt. Imported package identity is
+not a claim that every imported sprite is used by enabled release scenes.

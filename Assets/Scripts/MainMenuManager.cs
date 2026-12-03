@@ -56,7 +56,7 @@ public class MainMenuManager : MonoBehaviour
         label.rectTransform.offsetMin = label.rectTransform.offsetMax = Vector2.zero;
         label.font = playerStatsText.font; label.fontSize = 36;
         label.alignment = TextAlignmentOptions.Center;
-        label.text = "FINAL EXIT - CREDITS\n\nDevelopment: Naz Aaron B. Ancheta\nMedieval pixel art asset FREE - Blackspire\nFree 2D Mega Pack - Brackeys\n2D Dungeon Art Background - Zhivko Minchev\nUnity template resources and TextMesh Pro\nLiberation Sans - Red Hat (SIL OFL 1.1)\n\nAI assistance: code review, optimization and verification\nVersion " + Application.version;
+        label.text = "FINAL EXIT - CREDITS\n\nDevelopment: Naz Aaron B. Ancheta\nMedieval pixel art asset FREE - Blackspire\nFree 2D Mega Pack - Brackeys\n2D Dungeon Pixel Art Tileset - Zhivko Minchev\nGameplay background source: unverified\nUnity template resources and TextMesh Pro\nLiberation Sans - Red Hat (SIL OFL 1.1)\n\nAI assistance: code review, optimization and verification\nVersion " + Application.version;
         var back = Instantiate(template, rect);
         back.name = "CreditsBackButton";
         back.GetComponent<RectTransform>().anchoredPosition = new Vector2(0, -350);
